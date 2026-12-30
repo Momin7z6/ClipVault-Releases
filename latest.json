@@ -1,0 +1,18 @@
+{
+  "tag_name": "v2.4.0",
+  "draft": false,
+  "body": "• Floating frosted-pill bottom bar with sliding spring capsule, bouncy icons & haptic tap!\n• Breathing top-right green status dot + glowing Browser FAB pulse + smooth directional tab transitions.\n• Dynamic app-wide accent colors synced to your App Icon Color + shimmer progress bars.\n• NEW Audio / Ringtone Cutter (with 2s Fade In/Out + 15s/30s/60s presets) + interactive dual-thumb RangeSlider on Video & Audio Cutters!",
+  "html_url": "https://github.com/Momin7z6/ClipVault-Releases",
+  "assets": [
+    {
+      "name": "app-arm64-v8a-release.apk",
+      "size": 74807094,
+      "browser_download_url": "https://raw.githubusercontent.com/Momin7z6/ClipVault-Releases/main/app-arm64-v8a-release.apk"
+    },
+    {
+      "name": "app-armeabi-v7a-release.apk",
+      "size": 67638348,
+      "browser_download_url": "https://raw.githubusercontent.com/Momin7z6/ClipVault-Releases/main/app-armeabi-v7a-release.apk"
+    }
+  ]
+}
